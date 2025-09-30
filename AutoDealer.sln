@@ -5,6 +5,8 @@ VisualStudioVersion = 17.14.36109.1 d17.14
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AutoDealer.Domain", "AutoDealer.Domain\AutoDealer.Domain.csproj", "{D9C01496-9092-4FD7-9181-6099CB3A98A1}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AutoDealer.Data", "AutoDealer.Data\AutoDealer.Data.csproj", "{5DE2EC50-ECA5-421A-A821-98E342DDD1AD}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -15,6 +17,10 @@ Global
 		{D9C01496-9092-4FD7-9181-6099CB3A98A1}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{D9C01496-9092-4FD7-9181-6099CB3A98A1}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{D9C01496-9092-4FD7-9181-6099CB3A98A1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5DE2EC50-ECA5-421A-A821-98E342DDD1AD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5DE2EC50-ECA5-421A-A821-98E342DDD1AD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5DE2EC50-ECA5-421A-A821-98E342DDD1AD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5DE2EC50-ECA5-421A-A821-98E342DDD1AD}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
