@@ -14,6 +14,9 @@ namespace AutoDealer.Data.Configuration
         public void Configure(EntityTypeBuilder<Model> builder)
         {
             builder.HasKey(e => e.Id);
+
+            builder.ToTable("Model");
+
             builder.Property(e => e.Name)
                 .IsRequired()
                 .HasMaxLength(100);

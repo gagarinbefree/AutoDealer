@@ -7,6 +7,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AutoDealer.Domain", "AutoDe
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AutoDealer.Data", "AutoDealer.Data\AutoDealer.Data.csproj", "{5DE2EC50-ECA5-421A-A821-98E342DDD1AD}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AutoDealer", "AutoDealer\AutoDealer.csproj", "{F7B9CB52-43D6-4E92-9E20-006D3AA76AEB}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -21,6 +23,10 @@ Global
 		{5DE2EC50-ECA5-421A-A821-98E342DDD1AD}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{5DE2EC50-ECA5-421A-A821-98E342DDD1AD}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{5DE2EC50-ECA5-421A-A821-98E342DDD1AD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F7B9CB52-43D6-4E92-9E20-006D3AA76AEB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F7B9CB52-43D6-4E92-9E20-006D3AA76AEB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F7B9CB52-43D6-4E92-9E20-006D3AA76AEB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F7B9CB52-43D6-4E92-9E20-006D3AA76AEB}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
